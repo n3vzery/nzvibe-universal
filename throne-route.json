@@ -1,0 +1,203 @@
+{
+  "default_outbound": "proxy",
+  "kind": "throne-route-profile",
+  "name": "Cozery Route",
+  "rules": [
+    {
+      "action": "hijack-dns",
+      "name": "imported rule #1",
+      "protocol": "dns",
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "ip_is_private": true,
+      "name": "imported rule #2",
+      "outbound": "direct",
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "name": "imported rule #3",
+      "outbound": "direct",
+      "rule_set": [
+        "geoip-ru",
+        "geosite-ru",
+        "geosite-category-ru",
+        "geosite-ru-available-only-inside"
+      ],
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "name": "minecraft",
+      "outbound": "direct",
+      "process_name": [
+        "javaw.exe"
+      ],
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "name": "standknife",
+      "outbound": "direct",
+      "process_name": [
+        "StandKnife.exe"
+      ],
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "name": "zzz",
+      "outbound": "direct",
+      "process_name": [
+        "ZenlessZoneZero.exe",
+        "HYP.exe",
+        "HYPHelper.exe",
+        "HYPWorker.exe"
+      ],
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "name": "tg",
+      "outbound": "🇨🇭 Switzerland | Direct | HY2",
+      "process_name": [
+        "KiloGram.exe"
+      ],
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "domain_suffix": [
+        "discord-attachments-uploads-prd.storage.googleapis.com"
+      ],
+      "name": "discord-upload",
+      "outbound": "🇨🇭 Switzerland | Direct | HY2",
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "domain_suffix": [
+        "x.com",
+        "twitter.com",
+        "t.co",
+        "twimg.com",
+        "twttr.com"
+      ],
+      "name": "x",
+      "outbound": "🇨🇭 Швейцария 🏴‍☠️",
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "domain_suffix": [
+        "instagram.com",
+        "cdninstagram.com",
+        "fbcdn.net",
+        "ig.me",
+        "instagr.am",
+        "facebook.com",
+        "facebook.net",
+        "threads.com",
+        "threads.net"
+      ],
+      "name": "instagram",
+      "outbound": "🇨🇭 Швейцария 🏴‍☠️",
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "domain_suffix": [
+        "youtube.com",
+        "youtu.be",
+        "youtube-nocookie.com",
+        "googlevideo.com",
+        "ytimg.com",
+        "ggpht.com",
+        "youtubei.googleapis.com",
+        "googleusercontent.com"
+      ],
+      "name": "youtube",
+      "outbound": "🇨🇭 Швейцария 🏴‍☠️",
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "domain_suffix": [
+        "metaaivm.com",
+        "muse.ai"
+      ],
+      "name": "muse.ai",
+      "outbound": "🇨🇭 Швейцария 🏴‍☠️",
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "name": "deepaicode",
+      "outbound": "🇩🇪 Германия",
+      "process_name": [
+        "DeepAI Code.exe"
+      ],
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "outbound": "🇩🇪 Германия",
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "domain_suffix": [
+        "soundcloud.com",
+        "sndcdn.com",
+        "soundcloud.cloud"
+      ],
+      "name": "soundcloud",
+      "outbound": "🇩🇪 Германия",
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "domain_suffix": [
+        "pornhub.org",
+        "pornhub.com",
+        "phncdn.com"
+      ],
+      "name": "ph",
+      "outbound": "🇩🇪 Германия",
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "name": "steam",
+      "outbound": "🇪🇪 Эстония",
+      "process_name": [
+        "steam.exe",
+        "steamwebhelper.exe"
+      ],
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "name": "discord",
+      "outbound": "🇪🇪 Эстония",
+      "process_name": [
+        "Discord.exe",
+        "DiscordCanary.exe"
+      ],
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "name": "ag",
+      "outbound": "🇸🇪 Швеция",
+      "process_name": [
+        "Antigravity.exe",
+        "language_server.exe"
+      ],
+      "type": "custom"
+    }
+  ],
+  "v": 1
+}
