@@ -1,4 +1,4 @@
-# nevzery-route
+# nzvibe-universal
 
 Throne remote routing profile (Cozery Route), auto-updated from this repository.
 
@@ -8,7 +8,7 @@ Throne remote routing profile (Cozery Route), auto-updated from this repository.
 2. New -> Remote profile.
 3. Paste the raw URL:
 
-   `https://raw.githubusercontent.com/n3vzery/nevzery-route/main/throne-route.txt`
+   `https://raw.githubusercontent.com/n3vzery/nzvibe-universal/main/throne-route.txt`
 
 4. Enable Auto update and save.
 5. For scheduled updates, also enable Subscription auto update and Auto update remote profiles in Throne settings.
