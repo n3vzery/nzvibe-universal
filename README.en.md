@@ -49,6 +49,10 @@ Edit `throne-route.json`, re-encode it into `main.txt`, push, then press Update 
 
 Only routing rules live here. Server names in the rules must match the names in your own subscriptions; no subscription links or keys are stored in this repository.
 
+## Contributing
+
+Have a BlackToys subscription and routing ideas? See [CONTRIBUTING.en.md](CONTRIBUTING.en.md).
+
 ## Servers
 
 The outbound names in this profile come from a BlackToys subscription: [BlackToysRobot on Telegram](https://t.me/BlackToysRobot?start=ref_u9RNVA47XY).
