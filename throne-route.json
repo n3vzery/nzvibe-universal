@@ -1,7 +1,7 @@
 {
   "default_outbound": "proxy",
   "kind": "throne-route-profile",
-  "name": "nzvibe-universal",
+  "name": "nzVibe Universal Custom",
   "rules": [
     {
       "action": "hijack-dns",
@@ -61,7 +61,7 @@
     {
       "action": "route",
       "name": "tg",
-      "outbound": "🇨🇭 Switzerland | Direct | HY2",
+      "outbound": "proxy",
       "process_name": [
         "KiloGram.exe"
       ],
@@ -73,7 +73,7 @@
         "discord-attachments-uploads-prd.storage.googleapis.com"
       ],
       "name": "discord-upload",
-      "outbound": "🇨🇭 Switzerland | Direct | HY2",
+      "outbound": "proxy",
       "type": "custom"
     },
     {
@@ -86,7 +86,7 @@
         "twttr.com"
       ],
       "name": "x",
-      "outbound": "🇨🇭 Швейцария 🏴‍☠️",
+      "outbound": "proxy",
       "type": "custom"
     },
     {
@@ -103,7 +103,7 @@
         "threads.net"
       ],
       "name": "instagram",
-      "outbound": "🇨🇭 Швейцария 🏴‍☠️",
+      "outbound": "proxy",
       "type": "custom"
     },
     {
@@ -119,7 +119,7 @@
         "googleusercontent.com"
       ],
       "name": "youtube",
-      "outbound": "🇨🇭 Швейцария 🏴‍☠️",
+      "outbound": "proxy",
       "type": "custom"
     },
     {
@@ -129,13 +129,13 @@
         "muse.ai"
       ],
       "name": "muse.ai",
-      "outbound": "🇨🇭 Швейцария 🏴‍☠️",
+      "outbound": "proxy",
       "type": "custom"
     },
     {
       "action": "route",
       "name": "deepaicode",
-      "outbound": "🇩🇪 Германия",
+      "outbound": "proxy",
       "process_name": [
         "DeepAI Code.exe"
       ],
@@ -150,7 +150,7 @@
         "claudeusercontent.com"
       ],
       "name": "claude",
-      "outbound": "🇩🇪 Германия",
+      "outbound": "proxy",
       "type": "custom"
     },
     {
@@ -161,7 +161,7 @@
         "soundcloud.cloud"
       ],
       "name": "soundcloud",
-      "outbound": "🇩🇪 Германия",
+      "outbound": "proxy",
       "type": "custom"
     },
     {
@@ -172,13 +172,13 @@
         "phncdn.com"
       ],
       "name": "ph",
-      "outbound": "🇩🇪 Германия",
+      "outbound": "proxy",
       "type": "custom"
     },
     {
       "action": "route",
       "name": "steam",
-      "outbound": "🇪🇪 Эстония",
+      "outbound": "proxy",
       "process_name": [
         "steam.exe",
         "steamwebhelper.exe"
@@ -188,7 +188,7 @@
     {
       "action": "route",
       "name": "discord",
-      "outbound": "🇪🇪 Эстония",
+      "outbound": "proxy",
       "process_name": [
         "Discord.exe",
         "DiscordCanary.exe"
@@ -198,7 +198,7 @@
     {
       "action": "route",
       "name": "ag",
-      "outbound": "🇸🇪 Швеция",
+      "outbound": "proxy",
       "process_name": [
         "Antigravity.exe",
         "language_server.exe"
