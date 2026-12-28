@@ -1,7 +1,7 @@
 {
   "default_outbound": "proxy",
   "kind": "throne-route-profile",
-  "name": "nzvibe-universal",
+  "name": "nzVibe Universal Stable",
   "rules": [
     {
       "action": "hijack-dns",
