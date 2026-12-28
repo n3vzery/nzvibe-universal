@@ -1,52 +1,55 @@
 # nzvibe-universal
 
-Throne remote routing profile (nzvibe-universal), auto-updated from this repository.
+Русский | [English](README.en.md)
 
-## Use in Throne
+Удалённый профиль маршрутизации для Throne (nzvibe-universal), автообновляется из этого репозитория.
 
-1. Open routing settings, Route tab.
+## Использование в Throne
+
+1. Открой настройки маршрутизации, вкладку Route.
 2. New -> Remote profile.
-3. Paste the raw URL:
-
+3. Вставь Raw-ссылку:
 
 ```
 https://raw.githubusercontent.com/n3vzery/nzvibe-universal/main/main.txt
 ```
 
-4. Enable Auto update and save.
-5. For scheduled updates, also enable Subscription auto update and Auto update remote profiles in Throne settings.
+4. Включи Auto update и сохрани.
+5. Чтобы обновлялось по расписанию, включи ещё Subscription auto update и Auto update remote profiles в настройках Throne.
 
-## Variants
+## Варианты
 
-Three branches, same rule presets, different outbounds and update pace. Each branch serves its profile as `main.txt`:
+Три ветки, одни и те же пресеты правил, разные выходы и темп обновлений. В каждой ветке профиль лежит как `main.txt`:
 
-- **nzVibe Universal Custom** (branch `custom`) - no countries specified: every non-direct rule points at the generic `proxy` outbound, set your own servers per rule. This variant does not change.
+- **nzVibe Universal Custom** (ветка `custom`) - страны не указаны: все правила, кроме direct, стоят на общий выход `proxy`, свои серверы указывай сам по каждому правилу. Этот вариант не меняется.
 
 ```
 https://raw.githubusercontent.com/n3vzery/nzvibe-universal/custom/main.txt
 ```
-- **nzVibe Universal Stable** (branch `stable`) - our tested setup with countries filled in. Updated only when a Regular change has proven itself.
+
+- **nzVibe Universal Stable** (ветка `stable`) - наша проверенная версия со странами. Обновляется только когда изменение из Regular себя показало.
 
 ```
 https://raw.githubusercontent.com/n3vzery/nzvibe-universal/stable/main.txt
 ```
-- **nzVibe Universal Regular** (branch `regular`) - our setup, updated regularly; changes land here first and move to Stable once they work well.
+
+- **nzVibe Universal Regular** (ветка `regular`) - наша версия со странами, обновляется регулярно; изменения сначала попадают сюда и переходят в Stable, когда всё работает хорошо.
 
 ```
 https://raw.githubusercontent.com/n3vzery/nzvibe-universal/regular/main.txt
 ```
 
-## Files
+## Файлы
 
-- `main.txt` - the profile Throne fetches (`throne://route/...`).
-- `throne-route.json` - the same profile decoded, for reading and editing.
+- `main.txt` - профиль, который забирает Throne (`throne://route/...`).
+- `throne-route.json` - тот же профиль в декодированном виде, для чтения и правок.
 
-## Editing
+## Редактирование
 
-Edit `throne-route.json`, re-encode it into `main.txt`, push, then press Update in Throne. The remote profile itself is not editable inside Throne while Auto update is on.
+Правь `throne-route.json`, перекодируй его в `main.txt`, запушь и нажми Update в Throne. Сам удалённый профиль внутри Throne при включённом Auto update не редактируется.
 
-Only routing rules live here. Server names in the rules must match the names in your own subscriptions; no subscription links or keys are stored in this repository.
+Здесь лежат только правила маршрутизации. Названия серверов в правилах должны совпадать с названиями в твоих подписках; ссылок на подписки и ключей в этом репозитории нет.
 
-## Servers
+## Серверы
 
-The outbound names in this profile come from a BlackToys subscription: [BlackToysRobot on Telegram](https://t.me/BlackToysRobot?start=ref_u9RNVA47XY).
+Названия выходов в этом профиле взяты из подписки BlackToys: [BlackToysRobot в Telegram](https://t.me/BlackToysRobot?start=ref_u9RNVA47XY).
