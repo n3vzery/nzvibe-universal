@@ -27,4 +27,4 @@ Only routing rules live here. Server names in the rules must match the names in 
 
 ## Servers
 
-The outbound names in this profile come from a BlackToys subscription: [BlackToysRobot on Telegram](https://t.me/BlackToysRobot?start=ref_u9RNVA47XY) (referral link).
+The outbound names in this profile come from a BlackToys subscription: [BlackToysRobot on Telegram](https://t.me/BlackToysRobot?start=ref_u9RNVA47XY).
