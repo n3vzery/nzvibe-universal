@@ -1,6 +1,6 @@
 # nzvibe-universal
 
-Throne remote routing profile (Cozery Route), auto-updated from this repository.
+Throne remote routing profile (nzvibe-universal), auto-updated from this repository.
 
 ## Use in Throne
 

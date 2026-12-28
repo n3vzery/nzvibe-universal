@@ -1,7 +1,7 @@
 {
   "default_outbound": "proxy",
   "kind": "throne-route-profile",
-  "name": "Cozery Route",
+  "name": "nzvibe-universal",
   "rules": [
     {
       "action": "hijack-dns",
