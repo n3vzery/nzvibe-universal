@@ -50,6 +50,10 @@ https://raw.githubusercontent.com/n3vzery/nzvibe-universal/regular/main.txt
 
 Здесь лежат только правила маршрутизации. Названия серверов в правилах должны совпадать с названиями в твоих подписках; ссылок на подписки и ключей в этом репозитории нет.
 
+## Вклад
+
+Есть подписка BlackToys и идеи по маршрутизации? Смотри [CONTRIBUTING.md](CONTRIBUTING.md).
+
 ## Серверы
 
 Названия выходов в этом профиле взяты из подписки BlackToys: [BlackToysRobot в Telegram](https://t.me/BlackToysRobot?start=ref_u9RNVA47XY).
