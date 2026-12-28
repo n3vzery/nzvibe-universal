@@ -15,12 +15,13 @@ Throne remote routing profile (nzvibe-universal), auto-updated from this reposit
 
 ## Files
 
-- `throne-route.txt` - the profile Throne fetches (`throne://route/...`).
+- `throne-route-v2.txt` - the profile Throne fetches (`throne://route/...`).
+- `throne-route.txt` - the same profile at the original path.
 - `throne-route.json` - the same profile decoded, for reading and editing.
 
 ## Editing
 
-Edit `throne-route.json`, re-encode it into `throne-route.txt`, push, then press Update in Throne. The remote profile itself is not editable inside Throne while Auto update is on.
+Edit `throne-route.json`, re-encode it into `throne-route.txt` and `throne-route-v2.txt`, push, then press Update in Throne. The remote profile itself is not editable inside Throne while Auto update is on.
 
 Only routing rules live here. Server names in the rules must match the names in your own subscriptions; no subscription links or keys are stored in this repository.
 
