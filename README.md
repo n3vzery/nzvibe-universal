@@ -8,7 +8,10 @@ Throne remote routing profile (nzvibe-universal), auto-updated from this reposit
 2. New -> Remote profile.
 3. Paste the raw URL:
 
-   `https://raw.githubusercontent.com/n3vzery/nzvibe-universal/main/main.txt`
+
+```
+https://raw.githubusercontent.com/n3vzery/nzvibe-universal/main/main.txt
+```
 
 4. Enable Auto update and save.
 5. For scheduled updates, also enable Subscription auto update and Auto update remote profiles in Throne settings.
@@ -18,11 +21,20 @@ Throne remote routing profile (nzvibe-universal), auto-updated from this reposit
 Three branches, same rule presets, different outbounds and update pace. Each branch serves its profile as `main.txt`:
 
 - **nzVibe Universal Custom** (branch `custom`) - no countries specified: every non-direct rule points at the generic `proxy` outbound, set your own servers per rule. This variant does not change.
-  `https://raw.githubusercontent.com/n3vzery/nzvibe-universal/custom/main.txt`
+
+```
+https://raw.githubusercontent.com/n3vzery/nzvibe-universal/custom/main.txt
+```
 - **nzVibe Universal Stable** (branch `stable`) - our tested setup with countries filled in. Updated only when a Regular change has proven itself.
-  `https://raw.githubusercontent.com/n3vzery/nzvibe-universal/stable/main.txt`
+
+```
+https://raw.githubusercontent.com/n3vzery/nzvibe-universal/stable/main.txt
+```
 - **nzVibe Universal Regular** (branch `regular`) - our setup, updated regularly; changes land here first and move to Stable once they work well.
-  `https://raw.githubusercontent.com/n3vzery/nzvibe-universal/regular/main.txt`
+
+```
+https://raw.githubusercontent.com/n3vzery/nzvibe-universal/regular/main.txt
+```
 
 ## Files
 
