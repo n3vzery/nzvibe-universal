@@ -23,3 +23,7 @@ Throne remote routing profile (nzvibe-universal), auto-updated from this reposit
 Edit `throne-route.json`, re-encode it into `throne-route.txt`, push, then press Update in Throne. The remote profile itself is not editable inside Throne while Auto update is on.
 
 Only routing rules live here. Server names in the rules must match the names in your own subscriptions; no subscription links or keys are stored in this repository.
+
+## Servers
+
+The outbound names in this profile come from a BlackToys subscription: [BlackToysRobot on Telegram](https://t.me/BlackToysRobot?start=ref_u9RNVA47XY) (referral link).
