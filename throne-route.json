@@ -146,7 +146,19 @@
     {
       "action": "route",
       "domain_suffix": [
-        "gemini.google.com"
+        "gemini.google.com",
+        "bard.google.com",
+        "aistudio.google.com",
+        "makersuite.google.com",
+        "ai.google.dev",
+        "generativelanguage.googleapis.com",
+        "proactivebackend-pa.googleapis.com",
+        "clients6.google.com",
+        "accounts.google.com",
+        "oauth2.googleapis.com",
+        "ssl.gstatic.com",
+        "notebooklm.google.com",
+        "labs.google"
       ],
       "name": "gemini",
       "outbound": "🇳🇱 Нидерланды",
@@ -207,7 +219,7 @@
     {
       "action": "route",
       "name": "ag",
-      "outbound": "🇸🇪 Швеция",
+      "outbound": "🇳🇱 Нидерланды",
       "process_name": [
         "Antigravity.exe",
         "language_server.exe"
