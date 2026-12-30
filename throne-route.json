@@ -119,17 +119,7 @@
         "googleusercontent.com"
       ],
       "name": "youtube",
-      "outbound": "🇨🇭 Швейцария 🏴‍☠️",
-      "type": "custom"
-    },
-    {
-      "action": "route",
-      "domain_suffix": [
-        "metaaivm.com",
-        "muse.ai"
-      ],
-      "name": "muse.ai",
-      "outbound": "🇨🇭 Швейцария 🏴‍☠️",
+      "outbound": "🇦🇪 ОАЭ Игровой 🔥",
       "type": "custom"
     },
     {
@@ -156,6 +146,15 @@
     {
       "action": "route",
       "domain_suffix": [
+        "gemini.google.com"
+      ],
+      "name": "gemini",
+      "outbound": "🇳🇱 Нидерланды",
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "domain_suffix": [
         "soundcloud.com",
         "sndcdn.com",
         "soundcloud.cloud"
@@ -173,6 +172,16 @@
       ],
       "name": "ph",
       "outbound": "🇩🇪 Германия",
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "domain_suffix": [
+        "metaaivm.com",
+        "muse.ai"
+      ],
+      "name": "muse.ai",
+      "outbound": "🇪🇪 Эстония",
       "type": "custom"
     },
     {
