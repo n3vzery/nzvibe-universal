@@ -146,27 +146,6 @@
     {
       "action": "route",
       "domain_suffix": [
-        "gemini.google.com",
-        "bard.google.com",
-        "aistudio.google.com",
-        "makersuite.google.com",
-        "ai.google.dev",
-        "generativelanguage.googleapis.com",
-        "proactivebackend-pa.googleapis.com",
-        "clients6.google.com",
-        "accounts.google.com",
-        "oauth2.googleapis.com",
-        "ssl.gstatic.com",
-        "notebooklm.google.com",
-        "labs.google"
-      ],
-      "name": "gemini",
-      "outbound": "🇳🇱 Нидерланды",
-      "type": "custom"
-    },
-    {
-      "action": "route",
-      "domain_suffix": [
         "soundcloud.com",
         "sndcdn.com",
         "soundcloud.cloud"
@@ -189,20 +168,41 @@
     {
       "action": "route",
       "domain_suffix": [
-        "metaaivm.com",
-        "muse.ai"
+        "gemini.google.com",
+        "bard.google.com",
+        "aistudio.google.com",
+        "makersuite.google.com",
+        "ai.google.dev",
+        "generativelanguage.googleapis.com",
+        "proactivebackend-pa.googleapis.com",
+        "clients6.google.com",
+        "accounts.google.com",
+        "oauth2.googleapis.com",
+        "ssl.gstatic.com",
+        "notebooklm.google.com",
+        "labs.google"
       ],
-      "name": "muse.ai",
-      "outbound": "🇪🇪 Эстония",
+      "name": "gemini",
+      "outbound": "🇳🇱 Нидерланды",
       "type": "custom"
     },
     {
       "action": "route",
-      "name": "steam",
-      "outbound": "🇪🇪 Эстония",
+      "name": "ag",
+      "outbound": "🇳🇱 Нидерланды",
       "process_name": [
-        "steam.exe",
-        "steamwebhelper.exe"
+        "Antigravity.exe",
+        "language_server.exe"
+      ],
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "name": "ag",
+      "outbound": "🇸🇪 Швеция",
+      "process_name": [
+        "Antigravity.exe",
+        "language_server.exe"
       ],
       "type": "custom"
     },
@@ -213,16 +213,6 @@
       "process_name": [
         "Discord.exe",
         "DiscordCanary.exe"
-      ],
-      "type": "custom"
-    },
-    {
-      "action": "route",
-      "name": "ag",
-      "outbound": "🇳🇱 Нидерланды",
-      "process_name": [
-        "Antigravity.exe",
-        "language_server.exe"
       ],
       "type": "custom"
     }
