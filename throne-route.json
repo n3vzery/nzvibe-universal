@@ -119,17 +119,7 @@
         "googleusercontent.com"
       ],
       "name": "youtube",
-      "outbound": "🇨🇭 Швейцария 🏴‍☠️",
-      "type": "custom"
-    },
-    {
-      "action": "route",
-      "domain_suffix": [
-        "metaaivm.com",
-        "muse.ai"
-      ],
-      "name": "muse.ai",
-      "outbound": "🇨🇭 Швейцария 🏴‍☠️",
+      "outbound": "🇦🇪 ОАЭ Игровой 🔥",
       "type": "custom"
     },
     {
@@ -177,21 +167,32 @@
     },
     {
       "action": "route",
-      "name": "steam",
-      "outbound": "🇪🇪 Эстония",
-      "process_name": [
-        "steam.exe",
-        "steamwebhelper.exe"
+      "domain_suffix": [
+        "gemini.google.com",
+        "bard.google.com",
+        "aistudio.google.com",
+        "makersuite.google.com",
+        "ai.google.dev",
+        "generativelanguage.googleapis.com",
+        "proactivebackend-pa.googleapis.com",
+        "clients6.google.com",
+        "accounts.google.com",
+        "oauth2.googleapis.com",
+        "ssl.gstatic.com",
+        "notebooklm.google.com",
+        "labs.google"
       ],
+      "name": "gemini",
+      "outbound": "🇳🇱 Нидерланды",
       "type": "custom"
     },
     {
       "action": "route",
-      "name": "discord",
-      "outbound": "🇪🇪 Эстония",
+      "name": "ag",
+      "outbound": "🇳🇱 Нидерланды",
       "process_name": [
-        "Discord.exe",
-        "DiscordCanary.exe"
+        "Antigravity.exe",
+        "language_server.exe"
       ],
       "type": "custom"
     },
@@ -202,6 +203,16 @@
       "process_name": [
         "Antigravity.exe",
         "language_server.exe"
+      ],
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "name": "discord",
+      "outbound": "🇪🇪 Эстония",
+      "process_name": [
+        "Discord.exe",
+        "DiscordCanary.exe"
       ],
       "type": "custom"
     }
