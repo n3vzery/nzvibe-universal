@@ -198,11 +198,21 @@
     },
     {
       "action": "route",
-      "name": "ag",
-      "outbound": "🇸🇪 Швеция",
+      "domain_suffix": [
+        "metaaivm.com",
+        "muse.ai"
+      ],
+      "name": "muse.ai",
+      "outbound": "🇪🇪 Эстония",
+      "type": "custom"
+    },
+    {
+      "action": "route",
+      "name": "steam",
+      "outbound": "🇪🇪 Эстония",
       "process_name": [
-        "Antigravity.exe",
-        "language_server.exe"
+        "steam.exe",
+        "steamwebhelper.exe"
       ],
       "type": "custom"
     },
